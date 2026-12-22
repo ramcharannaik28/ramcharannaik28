@@ -12,6 +12,6 @@ Building full-stack web apps, backend APIs, and algorithmic systems.
 - **Upcoming:** Distributed Rate Limiter & Mini Search Engine with benchmarks.
 
 ### Links
-- LinkedIn: [Add your LinkedIn URL]
-- Resume: [Add link to your 1-page resume]
+- LinkedIn: https://www.linkedin.com/in/nenavath-ram-charan-naik-4b0745453
+- 
 -
