@@ -1,16 +1,17 @@
-## Hi there 👋
+# N. RAM CHARAN NAIK
 
-<!--
-**ramcharannaik28/ramcharannaik28** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+B.Tech Computer Science & Engineering (2nd Year) | NIT Andhra Pradesh  
+Building full-stack web apps, backend APIs, and algorithmic systems.
 
-Here are some ideas to get you started:
+- **Languages & Core:** C, Java, Python, JavaScript, SQL, HTML/CSS
+- **CS Foundations:** Data Structures & Algorithms, Operating Systems, Theory of Computation, Optimization
+- **Tools:** Git, Docker, Linux, VS Code, Google Colab
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Highlighted Work
+- **Smart Waste Management System (In Progress):** Four-tier architecture (React, Flask Blueprints, PostgreSQL), RBAC, and Nearest-Neighbour VRP routing with Haversine + OSRM.
+- **Upcoming:** Distributed Rate Limiter & Mini Search Engine with benchmarks.
+
+### Links
+- LinkedIn: [Add your LinkedIn URL]
+- Resume: [Add link to your 1-page resume]
+-
